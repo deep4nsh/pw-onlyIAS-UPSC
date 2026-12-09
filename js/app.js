@@ -296,7 +296,7 @@
 
       if (filtered.length === 0) {
         playlistsGrid.innerHTML = `
-          <div style="grid-column:1/-1;border:1px solid #27272a;background:#090a0d;border-radius:1rem;padding:2.5rem;text-align:center;">
+          <div style="grid-column:1/-1;border:1px solid #111111;background:#f8f9fa;border-radius:1rem;padding:2.5rem;text-align:center;">
             <p class="font-display" style="font-size:1.1rem;margin:0;">No matching playlists or chapters found.</p>
             <button type="button" id="reset-playlist-filters" class="btn btn-secondary btn-sm" style="margin-top:1rem;">Reset Filters</button>
           </div>`;
@@ -323,8 +323,8 @@
                 ${pl.videos
                   .map(
                     (v) => `
-                  <div style="padding-bottom:0.75rem;margin-bottom:0.75rem;border-bottom:1px solid #18181b;">
-                    <a href="playlists.html?playlist=${pl.id}&video=${v.id}" style="display:flex;justify-content:space-between;gap:0.5rem;font-size:12px;font-weight:600;color:#f4f4f5;">
+                  <div style="padding-bottom:0.75rem;margin-bottom:0.75rem;border-bottom:1px solid #111111;">
+                    <a href="playlists.html?playlist=${pl.id}&video=${v.id}" style="display:flex;justify-content:space-between;gap:0.5rem;font-size:12px;font-weight:600;color:#111111;">
                       <span style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap;">${v.title}</span>
                       <span class="font-mono-tech" style="color:#71717a;flex-shrink:0;">${v.duration}</span>
                     </a>
@@ -333,7 +333,7 @@
                         .map(
                           (ch) => `
                         <a href="playlists.html?playlist=${pl.id}&video=${v.id}&t=${ch.seconds}" class="chapter-chip">
-                          <span style="color:rgba(210,204,255,0.7);">${ch.timeLabel}</span> ${ch.title}
+                          <span style="color:#f16a24;">${ch.timeLabel}</span> ${ch.title}
                         </a>`
                         )
                         .join('')}
@@ -351,17 +351,17 @@
                 <img src="https://i.ytimg.com/vi/${first.youtubeVideoId}/hqdefault.jpg" alt="${pl.title}" loading="lazy" decoding="async" class="playlist-thumb" />
                 <div style="position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,0.85),rgba(0,0,0,0.15));"></div>
                 <div style="position:absolute;top:10px;left:10px;display:flex;gap:6px;">
-                  <span class="font-mono-tech" style="background:#5a4bda;color:#fff;padding:2px 10px;border-radius:9999px;font-size:10px;font-weight:700;">${pl.category}</span>
-                  <span class="font-mono-tech" style="background:rgba(0,0,0,0.75);color:#d2ccff;border:1px solid rgba(210,204,255,0.25);padding:2px 10px;border-radius:9999px;font-size:10px;">${pl.level}</span>
+                  <span class="font-mono-tech" style="background:#f16a24;color:#ffffff;padding:2px 10px;border-radius:9999px;font-size:10px;font-weight:700;">${pl.category}</span>
+                  <span class="font-mono-tech" style="background:rgba(0,0,0,0.75);color:#f16a24;border:1px solid rgba(255,255,255,0.25);padding:2px 10px;border-radius:9999px;font-size:10px;">${pl.level}</span>
                 </div>
-                <div style="position:absolute;bottom:10px;left:10px;background:rgba(0,0,0,0.75);padding:2px 8px;border-radius:4px;font-size:10px;color:#e4e4e7;" class="font-mono-tech">
+                <div style="position:absolute;bottom:10px;left:10px;background:rgba(0,0,0,0.75);padding:2px 8px;border-radius:4px;font-size:10px;color:#111111;" class="font-mono-tech">
                   ${pl.totalHours} · ${pl.videos.length} Lectures
                 </div>
               </a>
               <div style="padding:1.125rem 1.125rem 0;">
                 <h3 class="font-display" style="margin:0;font-size:1rem;font-weight:700;line-height:1.35;">${pl.title}</h3>
-                <div class="font-mono-tech" style="margin-top:0.5rem;font-size:11px;color:#a1a1aa;">
-                  <span style="color:#e4e4e7;">${pl.instructor}</span> · <span>${totalChapters} Chapters</span>
+                <div class="font-mono-tech" style="margin-top:0.5rem;font-size:11px;color:#71717a;">
+                  <span style="color:#111111;">${pl.instructor}</span> · <span>${totalChapters} Chapters</span>
                 </div>
                 ${chaptersHtml}
               </div>
@@ -422,10 +422,10 @@
             (w, i) => `
           <button type="button" class="why-tab-btn ${i === whyIdx ? 'active' : ''}" data-why-idx="${i}">
             <span style="display:flex;align-items:center;gap:1rem;">
-              <span class="font-mono-tech" style="font-size:12px;font-weight:600;color:${i === whyIdx ? '#d2ccff' : '#52525b'};">${w.num}</span>
+              <span class="font-mono-tech" style="font-size:12px;font-weight:600;color:${i === whyIdx ? '#f16a24' : '#71717a'};">${w.num}</span>
               <span class="font-display" style="font-size:15px;font-weight:600;">${w.title}</span>
             </span>
-            ${i === whyIdx ? '<span style="color:#d2ccff;font-size:12px;">▶</span>' : ''}
+            ${i === whyIdx ? '<span style="color:#f16a24;font-size:12px;">▶</span>' : ''}
           </button>`
           )
           .join('');
@@ -440,25 +440,25 @@
         whyDetail.innerHTML = `
           <div class="why-detail-grid">
             <div>
-              <div class="font-mono-tech" style="font-size:11px;font-weight:600;color:#d2ccff;">${item.num} · ${item.tag}</div>
+              <div class="font-mono-tech" style="font-size:11px;font-weight:600;color:#f16a24;">${item.num} · ${item.tag}</div>
               <h3 class="font-display" style="margin:0.5rem 0 0;font-size:1.75rem;font-weight:700;">${item.title}</h3>
-              <p style="margin-top:0.75rem;font-size:14px;line-height:1.6;color:#a1a1aa;">${item.description}</p>
+              <p style="margin-top:0.75rem;font-size:14px;line-height:1.6;color:#71717a;">${item.description}</p>
             </div>
             <div style="border:1px solid rgba(39,39,42,0.9);background:rgba(0,0,0,0.7);border-radius:1rem;padding:1rem;">
-              <div style="display:flex;justify-content:space-between;align-items:center;padding-bottom:0.65rem;margin-bottom:0.75rem;border-bottom:1px solid #27272a;">
-                <span class="font-mono-tech" style="font-size:11px;font-weight:600;color:#d2ccff;">${item.tag}</span>
-                <span style="width:8px;height:8px;border-radius:9999px;background:#5a4bda;"></span>
+              <div style="display:flex;justify-content:space-between;align-items:center;padding-bottom:0.65rem;margin-bottom:0.75rem;border-bottom:1px solid #111111;">
+                <span class="font-mono-tech" style="font-size:11px;font-weight:600;color:#f16a24;">${item.tag}</span>
+                <span style="width:8px;height:8px;border-radius:9999px;background:#f16a24;"></span>
               </div>
               <div style="display:flex;flex-direction:column;gap:0.6rem;">
                 ${item.nodes
                   .map(
                     (n, ni) => `
-                  <div style="display:flex;align-items:center;justify-content:space-between;border:1px solid #27272a;background:#111318;border-radius:0.75rem;padding:0.6rem 0.85rem;">
+                  <div style="display:flex;align-items:center;justify-content:space-between;border:1px solid #111111;background:#ffffff;border-radius:0.75rem;padding:0.6rem 0.85rem;">
                     <span style="display:flex;align-items:center;gap:0.6rem;">
-                      <span class="font-mono-tech" style="width:20px;height:20px;border-radius:9999px;background:rgba(90,75,218,0.2);color:#d2ccff;font-size:10px;font-weight:700;display:inline-flex;align-items:center;justify-content:center;">${ni + 1}</span>
-                      <span style="font-size:12px;font-weight:500;color:#e4e4e7;">${n}</span>
+                      <span class="font-mono-tech" style="width:20px;height:20px;border-radius:9999px;background:rgba(241,106,36,0.12);color:#f16a24;font-size:10px;font-weight:700;display:inline-flex;align-items:center;justify-content:center;">${ni + 1}</span>
+                      <span style="font-size:12px;font-weight:500;color:#111111;">${n}</span>
                     </span>
-                    <span style="color:#5a4bda;font-weight:700;font-size:12px;">✓</span>
+                    <span style="color:#f16a24;font-weight:700;font-size:12px;">✓</span>
                   </div>`
                   )
                   .join('')}
@@ -514,9 +514,9 @@
       }
       if (facCard) {
         facCard.innerHTML = `
-          <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0.75rem;padding-bottom:1rem;border-bottom:1px solid #27272a;">
+          <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0.75rem;padding-bottom:1rem;border-bottom:1px solid #111111;">
             <div>
-              <span class="font-mono-tech" style="display:inline-block;background:#5a4bda;color:#fff;padding:3px 12px;border-radius:9999px;font-size:10px;font-weight:700;">${f.badge}</span>
+              <span class="font-mono-tech" style="display:inline-block;background:#f16a24;color:#ffffff;padding:3px 12px;border-radius:9999px;font-size:10px;font-weight:700;">${f.badge}</span>
               <h3 class="font-display" style="margin:0.5rem 0 0;font-size:1.35rem;font-weight:700;">${f.name}</h3>
             </div>
             <span class="font-mono-tech" style="font-size:10px;color:#71717a;text-transform:uppercase;">PW OnlyIAS Faculty</span>
@@ -525,8 +525,8 @@
             ${f.credentials
               .map(
                 (c) => `
-              <li style="display:flex;align-items:flex-start;gap:0.6rem;font-size:13px;color:#e4e4e7;line-height:1.5;">
-                <span style="width:6px;height:6px;border-radius:9999px;background:#fbde47;margin-top:7px;flex-shrink:0;"></span>
+              <li style="display:flex;align-items:flex-start;gap:0.6rem;font-size:13px;color:#111111;line-height:1.5;">
+                <span style="width:6px;height:6px;border-radius:9999px;background:#f16a24;margin-top:7px;flex-shrink:0;"></span>
                 <span>${c}</span>
               </li>`
               )
@@ -543,11 +543,11 @@
         .slice(0, 6)
         .map(
           (r) => `
-        <a href="results.html" style="border:1px solid #27272a;background:#111318;border-radius:1rem;padding:0.6rem;text-align:center;display:block;">
-          <div class="font-display" style="width:44px;height:44px;margin-inline:auto;border-radius:9999px;border:1px solid rgba(90,75,218,0.4);background:#090a0d;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:12px;">
+        <a href="results.html" style="border:1px solid #111111;background:#ffffff;border-radius:1rem;padding:0.6rem;text-align:center;display:block;">
+          <div class="font-display" style="width:44px;height:44px;margin-inline:auto;border-radius:9999px;border:1px solid rgba(241,106,36,0.35);background:#f8f9fa;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:12px;">
             ${getInitials(r.name)}
           </div>
-          <div class="font-mono-tech" style="margin-top:6px;font-size:10px;font-weight:700;color:#fbde47;">AIR ${r.rank}</div>
+          <div class="font-mono-tech" style="margin-top:6px;font-size:10px;font-weight:700;color:#f16a24;">AIR ${r.rank}</div>
           <div class="font-mono-tech" style="font-size:9px;color:#71717a;">${r.medium}</div>
         </a>`
         )
@@ -564,11 +564,11 @@
           <div style="display:flex;align-items:center;gap:0.75rem;min-width:0;">
             <img src="${ch.avatar}" alt="${ch.name}" referrerpolicy="no-referrer" loading="lazy" decoding="async" style="width:36px;height:36px;border-radius:9999px;border:1px solid #3f3f46;object-fit:cover;flex-shrink:0;" />
             <div style="min-width:0;">
-              <div style="font-size:13px;font-weight:600;color:#f4f4f5;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;">${ch.name}</div>
+              <div style="font-size:13px;font-weight:600;color:#111111;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;">${ch.name}</div>
               <div class="font-mono-tech" style="font-size:10px;color:#71717a;">${ch.handle}</div>
             </div>
           </div>
-          <span class="font-mono-tech" style="border:1px solid #27272a;background:#090a0d;padding:2px 10px;border-radius:9999px;font-size:11px;font-weight:600;color:#e4e4e7;flex-shrink:0;">${ch.subs} ↗</span>
+          <span class="font-mono-tech" style="border:1px solid #111111;background:#f8f9fa;padding:2px 10px;border-radius:9999px;font-size:11px;font-weight:600;color:#111111;flex-shrink:0;">${ch.subs} ↗</span>
         </a>`
         )
         .join('');
@@ -590,7 +590,7 @@
         celDots.innerHTML = DATA.celebrations
           .map(
             (_, i) => `
-          <button type="button" data-cel-dot="${i}" aria-label="Slide ${i + 1}" style="height:8px;width:${i === slideIdx ? '28px' : '8px'};border-radius:9999px;border:none;background:${i === slideIdx ? '#5a4bda' : '#3f3f46'};transition:all 0.25s;"></button>`
+          <button type="button" data-cel-dot="${i}" aria-label="Slide ${i + 1}" style="height:8px;width:${i === slideIdx ? '28px' : '8px'};border-radius:9999px;border:none;background:${i === slideIdx ? '#f16a24' : '#3f3f46'};transition:all 0.25s;"></button>`
           )
           .join('');
         celDots.querySelectorAll('[data-cel-dot]').forEach((btn) => {
@@ -606,10 +606,10 @@
       celTrack.innerHTML = DATA.celebrations
         .map(
           (s) => `
-        <div style="width:100%;flex-shrink:0;padding:2rem;background:linear-gradient(135deg,rgba(90,75,218,0.28),#111318);min-height:240px;display:flex;flex-direction:column;justify-content:flex-end;">
-          <span class="font-mono-tech" style="display:inline-block;width:fit-content;background:#fbde47;color:#1b2124;padding:3px 10px;border-radius:9999px;font-size:10px;font-weight:700;">${s.badge}</span>
+        <div style="width:100%;flex-shrink:0;padding:2rem;background:linear-gradient(135deg,rgba(241,106,36,0.12),#ffffff);min-height:240px;display:flex;flex-direction:column;justify-content:flex-end;">
+          <span class="font-mono-tech" style="display:inline-block;width:fit-content;background:#f16a24;color:#ffffff;padding:3px 10px;border-radius:9999px;font-size:10px;font-weight:700;">${s.badge}</span>
           <h2 class="font-display" style="margin:0.75rem 0 0;font-size:1.75rem;font-weight:700;">${s.title}</h2>
-          <p style="margin:0.5rem 0 0;color:#d4d4d8;font-size:14px;max-width:42rem;">${s.subtitle}</p>
+          <p style="margin:0.5rem 0 0;color:#3f3f46;font-size:14px;max-width:42rem;">${s.subtitle}</p>
         </div>`
         )
         .join('');
@@ -635,16 +635,16 @@
       rankersTrack.innerHTML = DATA.rankers
         .map(
           (r) => `
-        <div style="width:225px;flex-shrink:0;border:1px solid #27272a;background:#111318;border-radius:1rem;overflow:hidden;">
-          <div style="position:relative;aspect-ratio:4/4.2;background:linear-gradient(135deg,rgba(90,75,218,0.2),#090a0d);display:flex;flex-direction:column;align-items:center;justify-content:center;border-bottom:1px solid #27272a;">
+        <div style="width:225px;flex-shrink:0;border:1px solid #111111;background:#ffffff;border-radius:1rem;overflow:hidden;">
+          <div style="position:relative;aspect-ratio:4/4.2;background:linear-gradient(135deg,rgba(241,106,36,0.12),#f8f9fa);display:flex;flex-direction:column;align-items:center;justify-content:center;border-bottom:1px solid #111111;">
             <span class="font-display" style="font-size:2rem;font-weight:700;">${getInitials(r.name)}</span>
             <span class="font-mono-tech" style="font-size:10px;color:#71717a;margin-top:4px;">MOCK TOPPER</span>
-            <span class="font-mono-tech" style="position:absolute;top:10px;left:10px;background:#fbde47;color:#1b2124;padding:2px 8px;border-radius:9999px;font-size:11px;font-weight:700;">AIR ${r.rank}</span>
-            <span class="font-mono-tech" style="position:absolute;top:10px;right:10px;background:rgba(0,0,0,0.8);border:1px solid #3f3f46;padding:2px 8px;border-radius:9999px;font-size:10px;">${r.medium}</span>
+            <span class="font-mono-tech" style="position:absolute;top:10px;left:10px;background:#f16a24;color:#ffffff;padding:2px 8px;border-radius:9999px;font-size:11px;font-weight:700;">AIR ${r.rank}</span>
+            <span class="font-mono-tech" style="position:absolute;top:10px;right:10px;background:#111111;color:#ffffff;border:1px solid #111111;padding:2px 8px;border-radius:9999px;font-size:10px;">${r.medium}</span>
           </div>
           <div style="padding:1rem;">
             <h3 class="font-display" style="margin:0;font-size:15px;font-weight:700;">${r.name}</h3>
-            <p class="font-mono-tech" style="margin:4px 0 0;font-size:11px;color:#a1a1aa;">${r.batch}</p>
+            <p class="font-mono-tech" style="margin:4px 0 0;font-size:11px;color:#71717a;">${r.batch}</p>
           </div>
         </div>`
         )
@@ -657,14 +657,14 @@
       storiesTrack.innerHTML = DATA.stories
         .map(
           (s) => `
-        <div style="width:min(86vw,440px);flex-shrink:0;border:1px solid #27272a;background:#000;border-radius:1rem;padding:1.5rem;display:flex;flex-direction:column;justify-content:space-between;">
+        <div style="width:min(86vw,440px);flex-shrink:0;border:1px solid #111111;background:#ffffff;border-radius:1rem;padding:1.5rem;display:flex;flex-direction:column;justify-content:space-between;">
           <div>
-            <span class="font-mono-tech" style="display:inline-block;border:1px solid rgba(90,75,218,0.4);background:rgba(90,75,218,0.15);color:#d2ccff;padding:2px 10px;border-radius:9999px;font-size:11px;">${s.highlight}</span>
+            <span class="font-mono-tech" style="display:inline-block;border:1px solid rgba(241,106,36,0.35);background:#fff4ed;color:#f16a24;padding:2px 10px;border-radius:9999px;font-size:11px;">${s.highlight}</span>
             <h3 class="font-display" style="margin:0.75rem 0 0;font-size:1.1rem;font-weight:700;">${s.studentName}</h3>
-            <p class="font-mono-tech" style="margin:2px 0 0;font-size:11px;color:#a1a1aa;">${s.credential}</p>
-            <p style="margin:1rem 0 0;font-size:14px;line-height:1.6;color:#d4d4d8;">${s.message}</p>
+            <p class="font-mono-tech" style="margin:2px 0 0;font-size:11px;color:#71717a;">${s.credential}</p>
+            <p style="margin:1rem 0 0;font-size:14px;line-height:1.6;color:#3f3f46;">${s.message}</p>
           </div>
-          <div class="font-mono-tech" style="margin-top:1.25rem;padding-top:0.75rem;border-top:1px solid #18181b;font-size:11px;color:#71717a;">${s.batchUsed}</div>
+          <div class="font-mono-tech" style="margin-top:1.25rem;padding-top:0.75rem;border-top:1px solid #111111;font-size:11px;color:#71717a;">${s.batchUsed}</div>
         </div>`
         )
         .join('');
@@ -690,13 +690,13 @@
         vidGrid.innerHTML = DATA.officialVideos
           .map(
             (v) => `
-          <button type="button" data-res-vid="${v.id}" style="text-align:left;overflow:hidden;border-radius:1rem;border:1px solid ${v.id === activeVid.id ? '#5a4bda' : '#27272a'};background:#111318;padding:0;color:#fff;">
-            <div style="position:relative;aspect-ratio:16/9;background:#000;">
+          <button type="button" data-res-vid="${v.id}" style="text-align:left;overflow:hidden;border-radius:1rem;border:1px solid ${v.id === activeVid.id ? '#f16a24' : '#111111'};background:#ffffff;padding:0;color:#111111;">
+            <div style="position:relative;aspect-ratio:16/9;background:#ffffff;">
               <img src="https://i.ytimg.com/vi/${v.youtubeVideoId}/hqdefault.jpg" alt="${v.title}" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;" />
             </div>
             <div style="padding:0.875rem;">
               <div class="font-display" style="font-size:13px;font-weight:700;line-height:1.35;">${v.title}</div>
-              <div class="font-mono-tech" style="margin-top:6px;font-size:11px;color:#a1a1aa;">${v.channelName}</div>
+              <div class="font-mono-tech" style="margin-top:6px;font-size:11px;color:#71717a;">${v.channelName}</div>
             </div>
           </button>`
           )
@@ -761,7 +761,7 @@
           .map(
             (ch) => `
           <button type="button" class="chapter-chip" data-seek="${ch.seconds}">
-            <span style="color:#d2ccff;">${ch.timeLabel}</span> ${ch.title}
+            <span style="color:#f16a24;">${ch.timeLabel}</span> ${ch.title}
           </button>`
           )
           .join('');
@@ -777,8 +777,8 @@
         listBox.innerHTML = activePl.videos
           .map(
             (v, idx) => `
-          <button type="button" data-vid="${v.id}" style="width:100%;text-align:left;padding:0.75rem;border-radius:0.75rem;border:1px solid ${v.id === activeVid.id ? '#5a4bda' : '#27272a'};background:${v.id === activeVid.id ? 'rgba(90,75,218,0.16)' : '#090a0d'};color:#fff;">
-            <div class="font-mono-tech" style="font-size:10px;color:#a1a1aa;">Lecture ${idx + 1} · ${v.duration}</div>
+          <button type="button" data-vid="${v.id}" style="width:100%;text-align:left;padding:0.75rem;border-radius:0.75rem;border:1px solid ${v.id === activeVid.id ? '#f16a24' : '#111111'};background:${v.id === activeVid.id ? '#fff4ed' : '#f8f9fa'};color:#111111;">
+            <div class="font-mono-tech" style="font-size:10px;color:#71717a;">Lecture ${idx + 1} · ${v.duration}</div>
             <div style="font-size:13px;font-weight:600;margin-top:3px;">${v.title}</div>
           </button>`
           )
@@ -827,15 +827,15 @@
           .map((f) => {
             const isOpen = openId === f.id;
             return `
-            <div style="border-radius:1rem;border:1px solid ${isOpen ? 'rgba(90,75,218,0.6)' : '#27272a'};background:#111318;overflow:hidden;">
-              <button type="button" data-faq-id="${f.id}" style="width:100%;display:flex;justify-content:space-between;align-items:flex-start;gap:1rem;padding:1.25rem;text-align:left;background:transparent;border:none;color:#fff;">
+            <div style="border-radius:1rem;border:1px solid ${isOpen ? 'rgba(90,75,218,0.6)' : '#111111'};background:#ffffff;overflow:hidden;">
+              <button type="button" data-faq-id="${f.id}" style="width:100%;display:flex;justify-content:space-between;align-items:flex-start;gap:1rem;padding:1.25rem;text-align:left;background:transparent;border:none;color:#111111;">
                 <div>
-                  <span style="display:inline-block;border:1px solid rgba(90,75,218,0.4);background:rgba(90,75,218,0.15);color:#d2ccff;padding:2px 10px;border-radius:9999px;font-size:11px;margin-bottom:6px;">${f.category}</span>
+                  <span style="display:inline-block;border:1px solid rgba(241,106,36,0.35);background:#fff4ed;color:#f16a24;padding:2px 10px;border-radius:9999px;font-size:11px;margin-bottom:6px;">${f.category}</span>
                   <h2 class="font-display" style="margin:0;font-size:1.05rem;font-weight:600;">${f.question}</h2>
                 </div>
-                <span style="color:#a1a1aa;font-size:14px;">${isOpen ? '▲' : '▼'}</span>
+                <span style="color:#71717a;font-size:14px;">${isOpen ? '▲' : '▼'}</span>
               </button>
-              ${isOpen ? `<div style="border-top:1px solid #27272a;padding:1rem 1.25rem 1.25rem;font-size:14px;line-height:1.6;color:#d4d4d8;">${f.answer}</div>` : ''}
+              ${isOpen ? `<div style="border-top:1px solid #111111;padding:1rem 1.25rem 1.25rem;font-size:14px;line-height:1.6;color:#3f3f46;">${f.answer}</div>` : ''}
             </div>`;
           })
           .join('');
