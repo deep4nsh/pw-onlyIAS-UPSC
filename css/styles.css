@@ -457,10 +457,10 @@ main {
   position: relative;
   margin-inline: auto;
   width: 100%;
-  max-width: 440px;
+  max-width: 500px;
   height: 310px;
   display: flex;
-  align-items: center;
+  align-items: flex-end;
   justify-content: center;
   overflow: hidden;
 }
@@ -469,6 +469,19 @@ main {
   .hero-graphic {
     height: 380px;
   }
+}
+
+.hero-founders-img {
+  position: relative;
+  z-index: 2;
+  height: 100%;
+  width: auto;
+  max-width: 100%;
+  object-fit: contain;
+  object-position: bottom center;
+  -webkit-mask-image: linear-gradient(to bottom, black 82%, transparent 100%);
+  mask-image: linear-gradient(to bottom, black 82%, transparent 100%);
+  filter: drop-shadow(0 12px 28px rgba(17, 17, 17, 0.14));
 }
 
 .hero-aura {
