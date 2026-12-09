@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lecture Player | PW OnlyIAS</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body data-page="playlists">
+    <div class="app-shell">
+      <header class="navbar">
+        <div class="container navbar-inner">
+          <a href="index.html" class="brand-logo"><div class="brand-circle">PW</div><div class="brand-text"><span class="brand-title">ONLYIAS</span><span class="brand-sub">UPSC CSE</span></div></a>
+          <nav class="nav-links">
+            <a href="index.html" class="nav-link" data-nav-page="home">Home</a>
+            <a href="playlists.html" class="nav-link" data-nav-page="playlists">Learn</a>
+            <a href="results.html" class="nav-link" data-nav-page="results">Results</a>
+            <a href="faqs.html" class="nav-link" data-nav-page="faqs">FAQs</a>
+          </nav>
+          <div class="nav-actions">
+            <a href="#" target="_blank" rel="noopener noreferrer" data-pw-app-link class="btn btn-gold btn-sm">Download PW App</a>
+            <a href="start.html" class="btn btn-primary btn-sm">Free UPSC Counseling ↗</a>
+          </div>
+          <button type="button" id="mobile-menu-toggle" class="mobile-menu-btn" aria-label="Toggle menu">☰</button>
+        </div>
+        <div id="mobile-drawer" class="mobile-drawer">
+          <a href="index.html" class="nav-link">Home</a>
+          <a href="playlists.html" class="nav-link active">Learn</a>
+          <a href="results.html" class="nav-link">Results</a>
+          <a href="faqs.html" class="nav-link">FAQs</a>
+          <a href="start.html" class="btn btn-primary">Free UPSC Counseling ↗</a>
+        </div>
+      </header>
+
+      <main class="container section-pad">
+        <div style="margin-bottom:1rem;">
+          <a href="index.html" class="font-mono-tech" style="font-size:12px;color:#a1a1aa;">← Back to Home</a>
+        </div>
+
+        <div id="player-playlist-switcher" class="no-scrollbar" style="display:flex;gap:0.5rem;overflow-x:auto;padding-bottom:1rem;"></div>
+
+        <div style="display:grid;gap:1.5rem;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));align-items:start;">
+          <div style="grid-column:span 2 / span 2;">
+            <div style="aspect-ratio:16/9;background:#000;border-radius:1rem;overflow:hidden;border:1px solid #27272a;">
+              <iframe id="player-iframe" title="PW OnlyIAS Player" style="width:100%;height:100%;border:0;" allowfullscreen></iframe>
+            </div>
+            <div style="margin-top:1rem;border:1px solid #27272a;background:#111318;border-radius:1rem;padding:1.25rem;">
+              <div id="player-video-meta" class="font-mono-tech" style="font-size:11px;color:#d2ccff;"></div>
+              <h1 id="player-video-title" class="font-display" style="margin:0.5rem 0 0;font-size:1.35rem;"></h1>
+              <div id="player-chapters" style="margin-top:1rem;display:flex;flex-wrap:wrap;gap:0.5rem;"></div>
+            </div>
+          </div>
+
+          <aside style="border:1px solid #27272a;background:#111318;border-radius:1rem;padding:1.25rem;">
+            <div class="font-mono-tech" style="font-size:11px;color:#a1a1aa;margin-bottom:0.75rem;">LECTURES IN PLAYLIST</div>
+            <div id="player-lecture-list" style="display:flex;flex-direction:column;gap:0.65rem;"></div>
+            <div style="margin-top:1.25rem;padding-top:1rem;border-top:1px solid #27272a;">
+              <a href="start.html" class="btn btn-primary btn-sm" style="width:100%;">Book Free UPSC Counseling ↗</a>
+            </div>
+          </aside>
+        </div>
+      </main>
+
+      <nav class="mobile-bottom-nav">
+        <a href="index.html" class="mobile-bottom-item" data-nav-page="home"><span>🏠</span><span>Home</span></a>
+        <a href="playlists.html" class="mobile-bottom-item" data-nav-page="playlists"><span>▶</span><span>Learn</span></a>
+        <a href="results.html" class="mobile-bottom-item" data-nav-page="results"><span>🏆</span><span>Results</span></a>
+        <a href="faqs.html" class="mobile-bottom-item" data-nav-page="faqs"><span>❓</span><span>FAQs</span></a>
+        <a href="start.html" class="mobile-bottom-item" data-nav-page="start"><span>✨</span><span>Roadmap</span></a>
+      </nav>
+    </div>
+    <script src="js/data.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Free UPSC Counseling | PW OnlyIAS</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body data-page="start">
+    <div class="app-shell">
+      <header class="navbar">
+        <div class="container navbar-inner">
+          <a href="index.html" class="brand-logo"><div class="brand-circle">PW</div><div class="brand-text"><span class="brand-title">ONLYIAS</span><span class="brand-sub">UPSC CSE</span></div></a>
+          <nav class="nav-links">
+            <a href="index.html" class="nav-link" data-nav-page="home">Home</a>
+            <a href="playlists.html" class="nav-link" data-nav-page="playlists">Learn</a>
+            <a href="results.html" class="nav-link" data-nav-page="results">Results</a>
+            <a href="faqs.html" class="nav-link" data-nav-page="faqs">FAQs</a>
+          </nav>
+          <div class="nav-actions">
+            <a href="#" target="_blank" rel="noopener noreferrer" data-pw-app-link class="btn btn-gold btn-sm">Download PW App</a>
+            <a href="start.html" class="btn btn-primary btn-sm">Free UPSC Counseling ↗</a>
+          </div>
+          <button type="button" id="mobile-menu-toggle" class="mobile-menu-btn" aria-label="Toggle menu">☰</button>
+        </div>
+        <div id="mobile-drawer" class="mobile-drawer">
+          <a href="index.html" class="nav-link">Home</a>
+          <a href="playlists.html" class="nav-link">Learn</a>
+          <a href="results.html" class="nav-link">Results</a>
+          <a href="faqs.html" class="nav-link">FAQs</a>
+          <a href="start.html" class="btn btn-primary">Free UPSC Counseling ↗</a>
+        </div>
+      </header>
+
+      <main class="bg-engineering-grid" style="flex:1;">
+        <div class="container section-pad two-col-grid">
+          <div>
+            <h1 class="hero-h1">Get Your Personalized UPSC <span id="counseling-hero-year">2028</span> Roadmap.</h1>
+            <p style="margin-top:1rem;color:#a1a1aa;font-size:16px;line-height:1.6;">
+              Get a 1-on-1 medium-specific strategy plan and batch guidance for our main Sankalp, Prahar &amp; Titan batches on the PW App.
+            </p>
+            <ul style="margin:1.5rem 0 0;padding:0;list-style:none;display:flex;flex-direction:column;gap:0.75rem;font-size:14px;color:#d4d4d8;">
+              <li><span style="color:#5a4bda;">✓</span> Right PW App batch fit (Sankalp, Prahar, Titan &amp; Optional)</li>
+              <li><span style="color:#5a4bda;">✓</span> GS Prelims + Mains subject order &amp; CSAT balance</li>
+              <li><span style="color:#5a4bda;">✓</span> Udaan, Current Wallah &amp; Mains Answer Evaluation schedule</li>
+            </ul>
+          </div>
+
+          <form id="start-counseling-form" class="form-card">
+            <div data-form-body style="display:flex;flex-direction:column;gap:1.1rem;">
+              <div>
+                <h2 class="font-display" style="margin:0;font-size:1.5rem;font-weight:700;">Book Free UPSC Counseling</h2>
+                <p style="margin:4px 0 0;font-size:12px;color:#a1a1aa;">Takes 20 seconds. Zero spam.</p>
+              </div>
+              <div>
+                <label class="form-label">Full Name</label>
+                <input type="text" required data-field="name" class="form-input" placeholder="e.g. Aarav Mishra" />
+              </div>
+              <div>
+                <label class="form-label">WhatsApp / Phone Number (10 Digits)</label>
+                <input type="tel" inputmode="numeric" required data-field="phone" class="form-input font-mono-tech" placeholder="9876543210" />
+                <div style="display:flex;justify-content:space-between;margin-top:6px;font-size:11px;">
+                  <span data-field="phone-hint" style="color:#71717a;">Enter 10 digits only (no leading 0 or +91).</span>
+                  <span data-field="phone-count" class="font-mono-tech" style="color:#71717a;">0/10</span>
+                </div>
+              </div>
+              <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:1rem;">
+                <div>
+                  <label class="form-label">Preferred Medium</label>
+                  <select data-field="medium" class="form-select">
+                    <option value="Hinglish">Hinglish (Sankalp / Prahar)</option>
+                    <option value="English">English (Titan)</option>
+                    <option value="Hindi">Hindi Medium</option>
+                    <option value="Optional + GS">Optional + GS Combo</option>
+                  </select>
+                </div>
+                <div>
+                  <label class="form-label">Target Exam Year</label>
+                  <select data-field="year" class="form-select">
+                    <option value="2028">UPSC 2028</option>
+                    <option value="2029">UPSC 2029</option>
+                  </select>
+                </div>
+              </div>
+              <button type="submit" class="btn btn-primary" style="width:100%;">Get Free UPSC 2028 Roadmap →</button>
+            </div>
+
+            <div data-form-success style="display:none;text-align:center;padding-block:2rem;">
+              <h3 class="font-display" style="margin:0;font-size:1.5rem;">Roadmap Request Confirmed</h3>
+              <p style="margin-top:0.5rem;font-size:14px;color:#a1a1aa;">
+                Thank you, <strong data-success-name style="color:#fff;"></strong>. Our PW OnlyIAS <span data-success-medium></span> team will call <span data-success-phone class="font-mono-tech" style="color:#fff;"></span>.
+              </p>
+              <button type="button" data-form-reset class="btn btn-secondary btn-sm" style="margin-top:1.25rem;">Submit Another</button>
+            </div>
+          </form>
+        </div>
+      </main>
+
+      <nav class="mobile-bottom-nav">
+        <a href="index.html" class="mobile-bottom-item" data-nav-page="home"><span>🏠</span><span>Home</span></a>
+        <a href="playlists.html" class="mobile-bottom-item" data-nav-page="playlists"><span>▶</span><span>Learn</span></a>
+        <a href="results.html" class="mobile-bottom-item" data-nav-page="results"><span>🏆</span><span>Results</span></a>
+        <a href="faqs.html" class="mobile-bottom-item" data-nav-page="faqs"><span>❓</span><span>FAQs</span></a>
+        <a href="start.html" class="mobile-bottom-item" data-nav-page="start"><span>✨</span><span>Roadmap</span></a>
+      </nav>
+    </div>
+    <script src="js/data.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>

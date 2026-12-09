@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Results &amp; Toppers Showcase | PW OnlyIAS</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body data-page="results">
+    <div class="app-shell">
+      <header class="navbar">
+        <div class="container navbar-inner">
+          <a href="index.html" class="brand-logo"><div class="brand-circle">PW</div><div class="brand-text"><span class="brand-title">ONLYIAS</span><span class="brand-sub">UPSC CSE</span></div></a>
+          <nav class="nav-links">
+            <a href="index.html" class="nav-link" data-nav-page="home">Home</a>
+            <a href="playlists.html" class="nav-link" data-nav-page="playlists">Learn</a>
+            <a href="results.html" class="nav-link" data-nav-page="results">Results</a>
+            <a href="faqs.html" class="nav-link" data-nav-page="faqs">FAQs</a>
+          </nav>
+          <div class="nav-actions">
+            <a href="#" target="_blank" rel="noopener noreferrer" data-pw-app-link class="btn btn-gold btn-sm">Download PW App</a>
+            <a href="start.html" class="btn btn-primary btn-sm">Free UPSC Counseling ↗</a>
+          </div>
+          <button type="button" id="mobile-menu-toggle" class="mobile-menu-btn" aria-label="Toggle menu">☰</button>
+        </div>
+        <div id="mobile-drawer" class="mobile-drawer">
+          <a href="index.html" class="nav-link">Home</a>
+          <a href="playlists.html" class="nav-link">Learn</a>
+          <a href="results.html" class="nav-link active">Results</a>
+          <a href="faqs.html" class="nav-link">FAQs</a>
+          <a href="start.html" class="btn btn-primary">Free UPSC Counseling ↗</a>
+        </div>
+      </header>
+
+      <main>
+        <section class="border-bottom bg-engineering-grid">
+          <div class="container section-pad" style="text-align:center;">
+            <h1 class="hero-h1">Past Results &amp; Rankers Showcase</h1>
+          </div>
+        </section>
+
+        <section class="container section-pad">
+          <div class="section-header"><h2 class="section-title">Result Celebrations &amp; Felicitation</h2></div>
+          <div style="position:relative;overflow:hidden;border-radius:1rem;border:1px solid #27272a;background:#090a0d;">
+            <div id="celebration-track" style="display:flex;transition:transform 0.6s ease;"></div>
+            <button type="button" id="cel-prev" aria-label="Previous" style="position:absolute;left:12px;top:50%;transform:translateY(-50%);width:38px;height:38px;border-radius:9999px;border:1px solid rgba(255,255,255,0.2);background:rgba(0,0,0,0.75);color:#fff;">‹</button>
+            <button type="button" id="cel-next" aria-label="Next" style="position:absolute;right:12px;top:50%;transform:translateY(-50%);width:38px;height:38px;border-radius:9999px;border:1px solid rgba(255,255,255,0.2);background:rgba(0,0,0,0.75);color:#fff;">›</button>
+            <div id="celebration-dots" style="display:flex;justify-content:center;gap:6px;padding:0.75rem;"></div>
+          </div>
+        </section>
+
+        <section class="container section-pad">
+          <div class="section-header"><h2 class="section-title">UPSC CSE Toppers (Sample Cards)</h2></div>
+          <div id="rankers-slider-wrap" class="slider-wrap">
+            <button type="button" data-slide="left" class="slider-arrow" aria-label="Scroll left">‹</button>
+            <div id="rankers-slider-track" class="slider-track no-scrollbar" style="gap:1rem;"></div>
+            <button type="button" data-slide="right" class="slider-arrow" aria-label="Scroll right">›</button>
+          </div>
+        </section>
+
+        <section class="border-top" style="background:rgba(9,9,11,0.4);">
+          <div class="container section-pad">
+            <div class="section-header"><h2 class="section-title">PW OnlyIAS Sessions &amp; Strategy</h2></div>
+            <div style="border:1px solid #27272a;border-radius:1rem;overflow:hidden;background:#090a0d;margin-bottom:1.5rem;">
+              <div style="padding:0.65rem 1rem;border-bottom:1px solid #27272a;background:#000;font-size:11px;color:#d4d4d8;" class="font-mono-tech" id="results-video-meta"></div>
+              <div class="two-col-grid" style="gap:0;">
+                <div style="aspect-ratio:16/9;background:#000;">
+                  <iframe id="results-video-iframe" title="PW OnlyIAS Video" style="width:100%;height:100%;border:0;" allowfullscreen></iframe>
+                </div>
+                <div style="padding:1.5rem;">
+                  <h3 id="results-video-title" class="font-display" style="margin:0;font-size:1.25rem;"></h3>
+                  <p id="results-video-desc" style="margin-top:0.75rem;color:#a1a1aa;font-size:14px;line-height:1.6;"></p>
+                </div>
+              </div>
+            </div>
+            <div id="results-videos-grid" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem;"></div>
+          </div>
+        </section>
+
+        <section class="border-top" style="background:rgba(9,9,11,0.6);">
+          <div class="container section-pad">
+            <div class="section-header"><h2 class="section-title">Why Aspirants Trust PW OnlyIAS</h2></div>
+            <div id="stories-slider-wrap" class="slider-wrap">
+              <button type="button" data-slide="left" class="slider-arrow" aria-label="Scroll left">‹</button>
+              <div id="stories-slider-track" class="slider-track no-scrollbar" style="gap:1rem;align-items:stretch;"></div>
+              <button type="button" data-slide="right" class="slider-arrow" aria-label="Scroll right">›</button>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <div class="container" style="padding-block:1.5rem;display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem;font-size:12px;">
+          <span>© <span id="footer-year">2026</span> PW OnlyIAS · Physics Wallah</span>
+          <a href="https://www.pw.live/upsc" target="_blank" rel="noopener noreferrer">pw.live/upsc</a>
+        </div>
+      </footer>
+
+      <nav class="mobile-bottom-nav">
+        <a href="index.html" class="mobile-bottom-item" data-nav-page="home"><span>🏠</span><span>Home</span></a>
+        <a href="playlists.html" class="mobile-bottom-item" data-nav-page="playlists"><span>▶</span><span>Learn</span></a>
+        <a href="results.html" class="mobile-bottom-item" data-nav-page="results"><span>🏆</span><span>Results</span></a>
+        <a href="faqs.html" class="mobile-bottom-item" data-nav-page="faqs"><span>❓</span><span>FAQs</span></a>
+        <a href="start.html" class="mobile-bottom-item" data-nav-page="start"><span>✨</span><span>Roadmap</span></a>
+      </nav>
+    </div>
+    <script src="js/data.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>
