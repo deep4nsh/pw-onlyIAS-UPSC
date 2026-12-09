@@ -76,7 +76,11 @@
                 </div>
               </div>
             </div>
-            <div id="results-videos-grid" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem;"></div>
+            <div id="results-videos-slider-wrap" class="slider-wrap">
+              <button type="button" data-slide="left" class="slider-arrow" aria-label="Scroll videos left">‹</button>
+              <div id="results-videos-grid" class="slider-track no-scrollbar" style="align-items:stretch;gap:1rem;"></div>
+              <button type="button" data-slide="right" class="slider-arrow" aria-label="Scroll videos right">›</button>
+            </div>
           </div>
         </section>
 

@@ -412,6 +412,38 @@ window.PW_UPSC_DATA = {
       channelName: 'OnlyIAS हिंदी माध्यम',
       description: 'Mohan Lal (AIR 53, Hindi Medium) shares his Interview Guidance Program experience with PW OnlyIAS.',
     },
+    {
+      id: 'v7',
+      youtubeVideoId: 'Kt_1OriFud8',
+      title: 'Uma Harathi (UPSC AIR 3) | Topper Mock Interview | PW OnlyIAS',
+      tag: 'IGP Interview',
+      channelName: 'PW OnlyIAS',
+      description: 'Official UPSC Topper Mock Interview session with Uma Harathi (AIR 3) at PW OnlyIAS.',
+    },
+    {
+      id: 'v8',
+      youtubeVideoId: 'PM4TUY7DeGw',
+      title: 'Aayushi Bansal (UPSC AIR 7) | Topper Mock Interview | PW OnlyIAS IGP',
+      tag: 'IGP Interview',
+      channelName: 'OnlyIAS Extended',
+      description: 'Aayushi Bansal (AIR 7, UPSC CSE) mock interview session under PW OnlyIAS IGP.',
+    },
+    {
+      id: 'v9',
+      youtubeVideoId: '9jUPaie63jM',
+      title: 'Garima Mundra (UPSC AIR 80) | Topper Mock Interview | PW OnlyIAS IGP',
+      tag: 'IGP Interview',
+      channelName: 'OnlyIAS Extended',
+      description: 'Garima Mundra (AIR 80, UPSC CSE) mock interview and personality test preparation with PW OnlyIAS.',
+    },
+    {
+      id: 'v10',
+      youtubeVideoId: 'FSDmdK8s7Mc',
+      title: 'Hindi Medium Strategy | Sukh Ram (UPSC AIR 448) | PW OnlyIAS',
+      tag: 'Topper Story',
+      channelName: 'OnlyIAS हिंदी माध्यम',
+      description: 'Sukh Ram (AIR 448, Hindi Medium) shares practical Mains and Prelims tips for Hindi medium aspirants.',
+    },
   ],
   faqs: [
     {
