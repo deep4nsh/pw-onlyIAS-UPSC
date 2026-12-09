@@ -607,10 +607,10 @@
       celTrack.innerHTML = DATA.celebrations
         .map(
           (s) => `
-        <div style="width:100%;flex-shrink:0;padding:2rem;background:linear-gradient(135deg,rgba(241,106,36,0.12),#ffffff);min-height:240px;display:flex;flex-direction:column;justify-content:flex-end;">
+        <div style="width:100%;flex-shrink:0;padding:1.25rem 3rem;background:linear-gradient(135deg,rgba(241,106,36,0.12),#ffffff);min-height:210px;display:flex;flex-direction:column;justify-content:flex-end;">
           <span class="font-mono-tech" style="display:inline-block;width:fit-content;background:#f16a24;color:#ffffff;padding:3px 10px;border-radius:9999px;font-size:10px;font-weight:700;">${s.badge}</span>
-          <h2 class="font-display" style="margin:0.75rem 0 0;font-size:1.75rem;font-weight:700;">${s.title}</h2>
-          <p style="margin:0.5rem 0 0;color:#3f3f46;font-size:14px;max-width:42rem;">${s.subtitle}</p>
+          <h2 class="font-display" style="margin:0.65rem 0 0;font-size:clamp(1.2rem,3vw,1.75rem);font-weight:700;">${s.title}</h2>
+          <p style="margin:0.45rem 0 0;color:#3f3f46;font-size:clamp(12px,2vw,14px);max-width:42rem;">${s.subtitle}</p>
         </div>`
         )
         .join('');

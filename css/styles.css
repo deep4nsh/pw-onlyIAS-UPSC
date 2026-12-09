@@ -464,11 +464,17 @@ main {
   margin-inline: auto;
   width: 100%;
   max-width: 500px;
-  height: 310px;
+  height: 245px;
   display: flex;
   align-items: flex-end;
   justify-content: center;
   overflow: hidden;
+}
+
+@media (min-width: 480px) {
+  .hero-graphic {
+    height: 300px;
+  }
 }
 
 @media (min-width: 640px) {
@@ -1127,7 +1133,7 @@ main {
 
 .two-col-grid {
   display: grid;
-  gap: 2rem;
+  gap: 1.5rem;
   align-items: center;
 }
 
@@ -1135,5 +1141,33 @@ main {
   .two-col-grid {
     grid-template-columns: repeat(2, 1fr);
     gap: 2.5rem;
+  }
+}
+
+.player-layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+  align-items: start;
+}
+
+@media (min-width: 1024px) {
+  .player-layout {
+    grid-template-columns: 2fr 1fr;
+    gap: 1.5rem;
+  }
+}
+
+.toppers-mini-grid {
+  margin-top: 1.25rem;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.625rem;
+}
+
+@media (min-width: 640px) {
+  .toppers-mini-grid {
+    grid-template-columns: repeat(6, 1fr);
+    gap: 0.75rem;
   }
 }
