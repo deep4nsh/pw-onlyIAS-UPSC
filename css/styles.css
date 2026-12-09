@@ -498,43 +498,13 @@ main {
   pointer-events: none;
 }
 
-.orbit-ring {
+.upsc-backdrop-svg {
   position: absolute;
-  top: 50%;
-  left: 50%;
-  border-radius: 9999px;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
   pointer-events: none;
-  will-change: transform;
-}
-
-.orbit-outer {
-  width: 260px;
-  height: 260px;
-  border: 1.5px dashed rgba(241, 106, 36, 0.4);
-  animation: spinCW 36s linear infinite;
-}
-
-.orbit-inner {
-  width: 205px;
-  height: 205px;
-  border: 1px solid rgba(17, 17, 17, 0.14);
-  animation: spinCCW 26s linear infinite;
-}
-
-@media (min-width: 640px) {
-  .orbit-outer {
-    width: 325px;
-    height: 325px;
-  }
-  .orbit-inner {
-    width: 255px;
-    height: 255px;
-  }
-}
-
-.orbit-dot {
-  position: absolute;
-  border-radius: 9999px;
 }
 
 .crest-card {
@@ -581,40 +551,8 @@ main {
   color: #111111;
 }
 
-@keyframes spinCW {
-  from {
-    transform: translate(-50%, -50%) rotate(0deg);
-  }
-  to {
-    transform: translate(-50%, -50%) rotate(360deg);
-  }
-}
-
-@keyframes spinCCW {
-  from {
-    transform: translate(-50%, -50%) rotate(0deg);
-  }
-  to {
-    transform: translate(-50%, -50%) rotate(-360deg);
-  }
-}
-
-@keyframes auraPulse {
-  0%,
-  100% {
-    transform: scale(0.96);
-    opacity: 0.75;
-  }
-  50% {
-    transform: scale(1.05);
-    opacity: 1;
-  }
-}
-
 @media (prefers-reduced-motion: reduce) {
-  .hero-aura,
-  .orbit-outer,
-  .orbit-inner {
+  .hero-aura {
     animation: none;
   }
 }

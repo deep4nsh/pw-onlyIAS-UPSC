@@ -68,13 +68,44 @@
 
             <div class="hero-graphic">
               <div class="hero-aura"></div>
-              <div class="orbit-ring orbit-outer">
-                <span class="orbit-dot" style="top:-4px;left:50%;width:8px;height:8px;background:#f16a24;box-shadow:0 0 12px #f16a24;transform:translateX(-50%);"></span>
-                <span class="orbit-dot" style="bottom:-3px;left:50%;width:6px;height:6px;background:#f16a24;box-shadow:0 0 10px #f16a24;transform:translateX(-50%);"></span>
-              </div>
-              <div class="orbit-ring orbit-inner">
-                <span class="orbit-dot" style="top:50%;right:-3px;width:6px;height:6px;background:#f16a24;box-shadow:0 0 10px #f16a24;transform:translateY(-50%);"></span>
-              </div>
+              <svg
+                class="upsc-backdrop-svg"
+                viewBox="0 0 420 380"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+                aria-hidden="true"
+              >
+                <!-- Architectural UPSC / Parliament Arch -->
+                <path
+                  d="M40 360V195C40 101.112 116.112 25 210 25C303.888 25 380 101.112 380 195V360"
+                  stroke="#f16a24"
+                  stroke-opacity="0.28"
+                  stroke-width="1.5"
+                  stroke-dasharray="6 6"
+                />
+                <path
+                  d="M68 360V198C68 119.576 131.576 56 210 56C288.424 56 352 119.576 352 198V360"
+                  stroke="#111111"
+                  stroke-opacity="0.1"
+                  stroke-width="1.2"
+                />
+                <!-- Subtle Ashoka Chakra Emblem at Crown -->
+                <circle cx="210" cy="110" r="46" stroke="#f16a24" stroke-opacity="0.22" stroke-width="1.5" />
+                <circle cx="210" cy="110" r="8" stroke="#f16a24" stroke-opacity="0.28" stroke-width="1.5" />
+                <g stroke="#f16a24" stroke-opacity="0.2" stroke-width="1">
+                  <line x1="210" y1="64" x2="210" y2="156" />
+                  <line x1="164" y1="110" x2="256" y2="110" />
+                  <line x1="177.5" y1="77.5" x2="242.5" y2="142.5" />
+                  <line x1="242.5" y1="77.5" x2="177.5" y2="142.5" />
+                </g>
+                <!-- Classical Pillars Silhouette -->
+                <g stroke="#111111" stroke-opacity="0.08" stroke-width="2">
+                  <line x1="88" y1="190" x2="88" y2="355" />
+                  <line x1="108" y1="190" x2="108" y2="355" />
+                  <line x1="312" y1="190" x2="312" y2="355" />
+                  <line x1="332" y1="190" x2="332" y2="355" />
+                </g>
+              </svg>
               <img
                 src="assets/hero-founders.png"
                 alt="Alakh Pandey Sir &amp; Sumit Rewari Sir — PW OnlyIAS"
