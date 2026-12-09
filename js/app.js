@@ -691,13 +691,13 @@
         vidGrid.innerHTML = DATA.officialVideos
           .map(
             (v) => `
-          <button type="button" data-res-vid="${v.id}" style="text-align:left;overflow:hidden;border-radius:1rem;border:1px solid ${v.id === activeVid.id ? '#f16a24' : '#111111'};background:#ffffff;padding:0;color:#111111;">
-            <div style="position:relative;aspect-ratio:16/9;background:#ffffff;">
+          <button type="button" data-res-vid="${v.id}" style="width:min(78vw,255px);flex-shrink:0;text-align:left;overflow:hidden;border-radius:1rem;border:1.5px solid ${v.id === activeVid.id ? '#f16a24' : '#e4e4e7'};background:#ffffff;padding:0;color:#111111;display:flex;flex-direction:column;justify-content:space-between;">
+            <div style="position:relative;aspect-ratio:16/9;background:#111111;width:100%;">
               <img src="https://i.ytimg.com/vi/${v.youtubeVideoId}/hqdefault.jpg" alt="${v.title}" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;" />
             </div>
-            <div style="padding:0.875rem;">
-              <div class="font-display" style="font-size:13px;font-weight:700;line-height:1.35;">${v.title}</div>
-              <div class="font-mono-tech" style="margin-top:6px;font-size:11px;color:#71717a;">${v.channelName}</div>
+            <div style="padding:0.875rem;flex:1;display:flex;flex-direction:column;justify-content:space-between;gap:0.4rem;">
+              <div class="font-display playlist-title-clamp" style="font-size:13px;">${v.title}</div>
+              <div class="font-mono-tech playlist-meta-line" style="margin-top:0;font-size:11px;">${v.channelName}</div>
             </div>
           </button>`
           )
@@ -712,6 +712,7 @@
       }
     }
     renderVideos();
+    initAutoSlidingRow(document.getElementById('results-videos-slider-wrap'), 32, 275);
   }
 
   function initPlaylistsPage() {
