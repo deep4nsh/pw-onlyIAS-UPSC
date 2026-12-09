@@ -354,19 +354,19 @@
                   <span class="font-mono-tech" style="background:#f16a24;color:#ffffff;padding:2px 10px;border-radius:9999px;font-size:10px;font-weight:700;">${pl.category}</span>
                   <span class="font-mono-tech" style="background:rgba(0,0,0,0.75);color:#f16a24;border:1px solid rgba(255,255,255,0.25);padding:2px 10px;border-radius:9999px;font-size:10px;">${pl.level}</span>
                 </div>
-                <div style="position:absolute;bottom:10px;left:10px;background:rgba(0,0,0,0.75);padding:2px 8px;border-radius:4px;font-size:10px;color:#111111;" class="font-mono-tech">
+                <div style="position:absolute;bottom:10px;left:10px;background:rgba(17,17,17,0.85);padding:3px 9px;border-radius:6px;font-size:10px;color:#ffffff;" class="font-mono-tech">
                   ${pl.totalHours} · ${pl.videos.length} Lectures
                 </div>
               </a>
               <div style="padding:1.125rem 1.125rem 0;">
-                <h3 class="font-display" style="margin:0;font-size:1rem;font-weight:700;line-height:1.35;">${pl.title}</h3>
-                <div class="font-mono-tech" style="margin-top:0.5rem;font-size:11px;color:#71717a;">
-                  <span style="color:#111111;">${pl.instructor}</span> · <span>${totalChapters} Chapters</span>
+                <h3 class="font-display playlist-title-clamp">${pl.title}</h3>
+                <div class="font-mono-tech playlist-meta-line">
+                  <span style="color:#111111;font-weight:600;">${pl.instructor}</span> · <span>${totalChapters} Chapters</span>
                 </div>
                 ${chaptersHtml}
               </div>
             </div>
-            <div style="margin:1rem 1.125rem 1.125rem;padding-top:0.875rem;border-top:1px solid rgba(39,39,42,0.7);display:flex;justify-content:space-between;align-items:center;gap:0.5rem;">
+            <div style="margin:1rem 1.125rem 1.125rem;padding-top:0.875rem;border-top:1px solid #e4e4e7;display:flex;justify-content:space-between;align-items:center;gap:0.5rem;">
               <a href="playlists.html?playlist=${pl.id}&video=${first.id}" class="btn btn-primary btn-sm">▶ Watch</a>
               <button type="button" data-toggle-ch="${pl.id}" class="btn btn-secondary btn-sm font-mono-tech">
                 ${isExp ? 'Hide Chapters ▲' : `Chapters (${totalChapters}) ▼`}
@@ -406,6 +406,7 @@
     renderPlaylists();
     initAutoSlidingRow(document.getElementById('subject-slider-wrap'), 38, 280);
     initAutoSlidingRow(document.getElementById('pills-slider-wrap'), 30, 240);
+    initAutoSlidingRow(document.getElementById('playlists-slider-wrap'), 32, 315);
 
     // Why PW OnlyIAS interactive auto-switching tabs
     const whyTabs = document.getElementById('why-tabs');
