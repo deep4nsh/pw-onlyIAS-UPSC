@@ -140,6 +140,13 @@ main {
   gap: 0.625rem;
 }
 
+.brand-logo-img {
+  height: 2.75rem;
+  width: auto;
+  object-fit: contain;
+  display: block;
+}
+
 .brand-circle {
   width: 2.5rem;
   height: 2.5rem;
