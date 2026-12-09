@@ -527,40 +527,6 @@ main {
   pointer-events: none;
 }
 
-.hero-corner-pill {
-  position: absolute;
-  bottom: 14px;
-  z-index: 4;
-  display: inline-flex;
-  align-items: center;
-  gap: 0.45rem;
-  border-radius: 9999px;
-  border: 1px solid #111111;
-  background: rgba(255, 255, 255, 0.94);
-  backdrop-filter: blur(8px);
-  padding: 0.4rem 0.85rem;
-  font-family: var(--font-mono);
-  font-size: 0.6875rem;
-  font-weight: 700;
-  color: #111111;
-  box-shadow: 0 8px 20px rgba(17, 17, 17, 0.1);
-}
-
-.hero-corner-left {
-  left: 0.75rem;
-}
-
-.hero-corner-right {
-  right: 0.75rem;
-}
-
-.hero-pill-dot {
-  width: 7px;
-  height: 7px;
-  border-radius: 9999px;
-  background: var(--orange);
-}
-
 .crest-card {
   position: relative;
   z-index: 2;
