@@ -498,13 +498,67 @@ main {
   pointer-events: none;
 }
 
-.upsc-backdrop-svg {
+.hero-podium-arch {
   position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 88%;
+  height: 78%;
+  border-radius: 9999px 9999px 1.5rem 1.5rem;
+  background: linear-gradient(180deg, #fff4ed 0%, #ffe6d5 55%, rgba(255, 255, 255, 0) 100%);
+  border: 1.5px solid rgba(241, 106, 36, 0.25);
+  border-bottom: none;
   z-index: 1;
   pointer-events: none;
+}
+
+.hero-podium-ring {
+  position: absolute;
+  bottom: 8%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 96%;
+  height: 74%;
+  border-radius: 9999px 9999px 1.5rem 1.5rem;
+  border: 1px solid rgba(17, 17, 17, 0.08);
+  border-bottom: none;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.hero-corner-pill {
+  position: absolute;
+  bottom: 14px;
+  z-index: 4;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  border-radius: 9999px;
+  border: 1px solid #111111;
+  background: rgba(255, 255, 255, 0.94);
+  backdrop-filter: blur(8px);
+  padding: 0.4rem 0.85rem;
+  font-family: var(--font-mono);
+  font-size: 0.6875rem;
+  font-weight: 700;
+  color: #111111;
+  box-shadow: 0 8px 20px rgba(17, 17, 17, 0.1);
+}
+
+.hero-corner-left {
+  left: 0.75rem;
+}
+
+.hero-corner-right {
+  right: 0.75rem;
+}
+
+.hero-pill-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 9999px;
+  background: var(--orange);
 }
 
 .crest-card {
